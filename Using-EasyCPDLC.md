@@ -20,8 +20,8 @@ The Main Window is the place from which all other CPDLC functions are launched o
 |---|---|
 | The Message Interface | Front and centre of the main window is the message interface. This is where all outbound and inbound messages are displayed. Right clicking on a message will bring up the [Message Management Menu](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#the-message-management-menu). |
 | The CONNECT Button | The CONNECT Button initialises the connection to all necessary external networks, such as Hoppie, Simbrief and your flight simulator. |
-| The TELEX Button | The TELEX Button opens the TELEX Window. |
-| The ATC Button | The ATC Button opens the CPDLC Window. |
+| The TELEX Button | The TELEX Button opens the [TELEX Window](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#the-telex-window). |
+| The ATC Button | The ATC Button opens the [CPDLC Window](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#the-atc-window). |
 | The Settings Button | The Settings Button (shown as a cog in the top right) opens [the settings window](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#the-settings-window). |
 | The Current ATC Unit Field | The Current ATC Unit Field will display the identifier of the Air Traffic Service Unit (ATSU) that EasyCPDLC is currently communicating with. If there is no valid ATSU, the field will display 4 dashed lines. |
 
