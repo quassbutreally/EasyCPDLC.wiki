@@ -18,12 +18,33 @@ The Main Window is the place from which all other CPDLC functions are launched o
 
 | Element | Function |
 |---|---|
-| The Message Interface | Front and centre of the main window is the message interface. This is where all outbound and inbound messages are displayed. Right clicking on a message will bring up the Message Management Menu. |
+| The Message Interface | Front and centre of the main window is the message interface. This is where all outbound and inbound messages are displayed. Right clicking on a message will bring up the [Message Management Menu](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#the-message-management-menu). |
 | The CONNECT Button | The CONNECT Button initialises the connection to all necessary external networks, such as Hoppie, Simbrief and your flight simulator. |
 | The TELEX Button | The TELEX Button opens the TELEX Window. |
 | The ATC Button | The ATC Button opens the CPDLC Window. |
 | The Settings Button | The Settings Button (shown as a cog in the top right) opens [the settings window](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#the-settings-window). |
 | The Current ATC Unit Field | The Current ATC Unit Field will display the identifier of the Air Traffic Service Unit (ATSU) that EasyCPDLC is currently communicating with. If there is no valid ATSU, the field will display 4 dashed lines. |
+
+### The Message Management Menu
+The Message Management Menu facilitates message management. Depending on the message in question, several options will be available.
+| Element | Function |
+| --- | --- |
+| DELETE | Deletes the current message. This is disabled for CPDLC messages that have not yet been acknowledged or responded to. |
+| DELETE ALL | Deletes all messages, except for CPDLC messages that have not yet been acknowledged or responded to. |
+| REPLY | Hovering over this shows the REPLY sub-menu. Dependent on the type of message, several REPLY options will be available. |
+
+### The REPLY Sub-Menu
+The Reply Sub-Menu facilitates replying to received messages. Depending on the message in question, several options will be available. EasyCPDLC automatically deduces what reply options are valid, so only appropriate options will be displayed. 
+
+| Element | Function |
+| --- | --- |
+| FREE TEXT | Opens the FREE TEXT mode of the TELEX Window, with the recipient pre-filled to be the sender of the original message. |
+| WILCO | Sends a WILCO message in reply. |
+| UNABLE | Sends an UNABLE message in reply. |
+| ROGER | Sends a ROGER message in reply. |
+| STANDBY | Sends a STANDBY message in reply. |
+| AFFIRM | Sends an AFFIRM message in reply. |
+| NEGATIVE | Sends a NEGATIVE message in reply. |
 
 ## The Settings Window
 The settings window allows the setting/changing of options that dictate how EasyCPDLC behaves.
