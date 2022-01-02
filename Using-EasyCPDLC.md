@@ -2,14 +2,19 @@
 EasyCPDLC's visual look is designed to be clean and easy to interpret. This means doing away with menu bars where possible. All windows can be resized by clicking and dragging the bottom right of the window, and can be moved by clicking and dragging on the EasyCPDLC logo.
 
 ***
+
 # Description of Windows
 
 This section contains visual and textual descriptions of all windows and panels in EasyCPDLC, to be used as a reference for navigating and understanding EasyCPDLC.
+
+***
 
 ## The Login Window
 The login window is your gateway to EasyCPDLC. It contains 2 fields, one for your Hoppie Logon Code and one for your VATSIM CID. If you wish EasyCPDLC to store your details for future use, tick the "Remember Me?" box. Once your details are filled in, click "Connect". This will take you to the EasyCPDLC Main Window.
 
 ![Login Window Image](https://i.imgur.com/M6Mnm3d.png) 
+
+***
 
 ## The Main Window
 The Main Window is the place from which all other CPDLC functions are launched or manipulated. It consists of several individual elements, each with a dedicated function.
