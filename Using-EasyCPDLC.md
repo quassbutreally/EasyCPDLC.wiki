@@ -137,7 +137,7 @@ Additionally, all Modes of Operation contain a common field.
 PDC Mode facilitates the sending of Pre-Departure Clearance messages. Almost all fields in this mode are pre-filled but can be edited in case they are incorrectly pre-filled. The format of this message is shown below. Elements between curly brackets are editable by the user.
 
 ```REQUEST PREDEP CLEARANCE {CALLSIGN} {AIRCRAFT TYPE}
-TO {DESTINATION} AT {ORIGI}
+TO {DESTINATION} AT {ORIGIN}
 STAND {STAND NUMBER} ATIS {ATIS LETTER}
 {ADDITIONAL TEXT (Max 255 characters)}
 ```
