@@ -89,10 +89,10 @@ The ATC Window facilitates the sending of ATC-specific messages, such as LOGON/L
 | Element | Function |
 | --- | --- |
 | The Message Manipulation Panel | The Message Manipulation panel facilitates the editing of messages. It will display an editable template dependent on the mode of operation the window is in. |
-| REQ PDC | Changes the Message Manipulation Panel to PDC Mode. |
-| LOGON | Changes the Message Manipulation Panel to Connection Manage Mode. |
-| REQUEST | Opens the REQUEST Submenu for selecting specific REQUEST Mode. |
-| REPORT | Changes the Message Manipulation Panel to REPORT Mode. |
+| REQ PDC | Changes the Message Manipulation Panel to [PDC Mode](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#pdc-mode). |
+| LOGON | Changes the Message Manipulation Panel to [Connection Manage Mode](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#connection-manage-mode). |
+| REQUEST | Opens the REQUEST Submenu for selecting specific [REQUEST Mode](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#the-request-submenu). |
+| REPORT | Changes the Message Manipulation Panel to [REPORT Mode](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#report-mode). |
 | CLEAR | Resets the Message Manipulation Panel to the default (empty) state. |
 | SEND | Sends the message. |
 
@@ -131,15 +131,15 @@ The exact logic behind prefilling fields is shown below.
 | Valid Simbrief User ID Specified | EasyCPDLC generates a list of fixes that could be used in a position report. When the WAYPOINT 1 field is changed, the text is compared against this list. If a matching fix is found, EasyCPDLC will automatically attempt to fill the WAYPOINT 1, WAYPOINT 2 and WAYPOINT 3 fields.
 | Flight Simulator Connection Exists | FLIGHT LEVEL is prefilled with the current pressure altitude of the aircraft. |
 
-### REQUEST Submenu
+### The REQUEST Submenu
 The REQUEST Submenu lists several sub-modes for the Message Manipulation Panel.
 
 | Element | Function |
 | --- | --- |
-| DIRECT | Changes the Message Manipulation Panel to DIRECT mode. |
-| LEVEL | Changes the Message Manipulation Panel to LEVEL mode. |
-| SPEED | Changes the Message Manipulation Panel to SPEED mode. |
-| WHEN CAN WE? | Changes the Message Manipulation Panel to ENQUIRE mode. |
+| DIRECT | Changes the Message Manipulation Panel to [DIRECT Mode](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#direct-mode). |
+| LEVEL | Changes the Message Manipulation Panel to [LEVEL Mode](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#level-mode). |
+| SPEED | Changes the Message Manipulation Panel to [SPEED Mode](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#speed-mode). |
+| WHEN CAN WE? | Changes the Message Manipulation Panel to [ENQUIRE Mode](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#enquire-mode). |
 
 #### DIRECT Mode
 DIRECT Mode facilitates sending of direct-to requests. The format of this message is shown below. Elements between curly brackets are editable by the user.
