@@ -35,7 +35,7 @@ The settings window allows the setting/changing of options that dictate how Easy
 | Keep Window On Top (y/n) | Toggles whether EasyCPDLC minimises when another window is selected or whether the window stays visible. This applies to all EasyCPDLC windows |
 | Play Sound on Message Receive (y/n) | Toggles whether EasyCPDLC plays an audio alert when a message is received |
 | Use Simulator Connection (y/n) | Toggles whether or not EasyCPDLC will interface with the simulator. This enables certain features such as ADS-C automatic position reporting and prefilling of certain fields. |
-| Simbrief Pilot ID | If a valid pilot ID is entered, EasyCPDLC will load the most recent flight plan from SimBrief and use that to generate a list of reporting points that can be used for position reports etc. |
+| Simbrief Pilot ID | If a valid pilot ID is entered, EasyCPDLC will load the most recent flight plan from Simbrief and use that to generate a list of reporting points that can be used for position reports etc. |
 | CANCEL | Cancels all changes and reverts to state before the window was opened. |
 | OK | Saves changes and implements them. |
 
@@ -47,9 +47,9 @@ The TELEX Window facilitates sending of TELEX messages and information requests.
 | Element | Function |
 |---|---|
 | The Message Manipulation Panel | The Message Manipulation panel facilitates the editing of messages. It will display an editable template dependent on the mode of operation the window is in|
-| FREE TEXT | The default state of the TELEX Window. Puts the Message Manipulation Panel into FREE TEXT Mode.|
-| METAR |  Puts the Message Manipulation Panel into METAR REQUEST Mode.|
-| ATIS | Puts the Message Manipulation Panel into ATIS REQUEST Mode. |
+| FREE TEXT | The default state of the TELEX Window. Puts the Message Manipulation Panel into [FREE TEXT Mode](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#free-text-mode).|
+| METAR |  Puts the Message Manipulation Panel into [METAR REQUEST Mode](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#metar-request-mode).|
+| ATIS | Puts the Message Manipulation Panel into [ATIS REQUEST Mode](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#atis-request-mode). |
 | CLEAR | Returns the Message Manipulation Panel to default TELEX state and clears all data fields. |
 | SEND | Sends message. |
 
@@ -80,6 +80,8 @@ ATIS REQUEST Mode permits the sending of a ATIS REQUEST. If successful, the syst
 | Element | Function |
 | --- | --- |
 | STATION | The ICAO identifier of the requested station. |
+
+
 
 
 
