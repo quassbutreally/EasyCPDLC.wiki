@@ -23,7 +23,6 @@ The Main Window is the place from which all other CPDLC functions are launched o
 | The TELEX Button | The TELEX Button opens the TELEX Window. |
 | The ATC Button | The ATC Button opens the CPDLC Window. |
 | The Settings Button | The Settings Button (shown as a cog in the top right) opens [the settings window](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#the-settings-window). |
-| The Exit Button | The Exit Button terminates any existing connections and closes EasyCPDLC. |
 | The Current ATC Unit Field | The Current ATC Unit Field will display the identifier of the Air Traffic Service Unit (ATSU) that EasyCPDLC is currently communicating with. If there is no valid ATSU, the field will display 4 dashed lines. |
 
 ## The Settings Window
@@ -39,6 +38,9 @@ The settings window allows the setting/changing of options that dictate how Easy
 | Simbrief Pilot ID | If a valid pilot ID is entered, EasyCPDLC will load the most recent flight plan from SimBrief and use that to generate a list of reporting points that can be used for position reports etc. |
 | CANCEL | Cancels all changes and reverts to state before the window was opened. |
 | OK | Saves changes and implements them. |
+
+## The TELEX Window
+
 
 ***
 
