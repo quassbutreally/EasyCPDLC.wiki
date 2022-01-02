@@ -22,7 +22,7 @@ The Main Window is the place from which all other CPDLC functions are launched o
 | The CONNECT Button | The CONNECT Button initialises the connection to all necessary external networks, such as Hoppie, Simbrief and your flight simulator. |
 | The TELEX Button | The TELEX Button opens the TELEX Window. |
 | The ATC Button | The ATC Button opens the CPDLC Window. |
-| The Settings Button | The Settings Button (shown as a cog in the top right) opens [the settings window](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#the-settings-window) |
+| The Settings Button | The Settings Button (shown as a cog in the top right) opens [the settings window](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#the-settings-window). |
 | The Exit Button | The Exit Button terminates any existing connections and closes EasyCPDLC. |
 | The Current ATC Unit Field | The Current ATC Unit Field will display the identifier of the Air Traffic Service Unit (ATSU) that EasyCPDLC is currently communicating with. If there is no valid ATSU, the field will display 4 dashed lines. |
 
