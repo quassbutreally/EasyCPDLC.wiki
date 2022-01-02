@@ -40,9 +40,46 @@ The settings window allows the setting/changing of options that dictate how Easy
 | OK | Saves changes and implements them. |
 
 ## The TELEX Window
+The TELEX Window facilitates sending of TELEX messages and information requests. By default, the TELEX window is in the "FREE TEXT" mode of operation.
 
+![TELEX Window Image](https://i.imgur.com/1R0Ay9f.png)
 
-***
+| Element | Function |
+|---|---|
+| The Message Manipulation Panel | The Message Manipulation panel facilitates the editing of messages. It will display an editable template dependent on the mode of operation the window is in|
+| FREE TEXT | The default state of the TELEX Window. Puts the Message Manipulation Panel into FREE TEXT Mode.|
+| METAR |  Puts the Message Manipulation Panel into METAR REQUEST Mode.|
+| ATIS | Puts the Message Manipulation Panel into ATIS REQUEST Mode. |
+| CLEAR | Returns the Message Manipulation Panel to default TELEX state and clears all data fields. |
+| SEND | Sends message. |
+
+### FREE TEXT Mode
+FREE TEXT Mode is the default mode of the TELEX subpage. It facilitates the sending of a text message (max 255 characters) to any other station on the Hoppie network, including other aircraft, ACARS and dispatch stations and ATC.
+
+![FREE TEXT Mode Image](https://i.imgur.com/1R0Ay9f.png)
+
+| Element | Function |
+| --- | --- |
+| RECIPIENT | The identifier of the intended recipient of the message. |
+| MSG | The message contents (maximum 255 characters permitted). |
+
+### METAR REQUEST Mode
+METAR REQUEST Mode permits the sending of a METAR REQUEST. If successful, the system will return the latest METAR for the specified airport.
+
+![METAR REQUEST Mode Image](https://i.imgur.com/8kC79on.png)
+
+| Element | Function |
+| --- | --- |
+| STATION | The ICAO identifier of the requested station. |
+
+### ATIS REQUEST Mode
+ATIS REQUEST Mode permits the sending of a ATIS REQUEST. If successful, the system will return the latest VATSIM ATIS for the specified airport.
+
+![ATIS REQUEST Mode Image](https://i.imgur.com/gd9ghSL.png)
+
+| Element | Function |
+| --- | --- |
+| STATION | The ICAO identifier of the requested station. |
 
 
 
