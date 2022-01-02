@@ -31,10 +31,10 @@ The Message Management Menu facilitates message management. Depending on the mes
 | --- | --- |
 | DELETE | Deletes the current message. This is disabled for CPDLC messages that have not yet been acknowledged or responded to. |
 | DELETE ALL | Deletes all messages, except for CPDLC messages that have not yet been acknowledged or responded to. |
-| REPLY | Hovering over this shows the REPLY sub-menu. Dependent on the type of message, several REPLY options will be available. |
+| REPLY | Hovering over this shows the [REPLY Submenu](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#the-reply-submenu). Dependent on the type of message, several REPLY options will be available. |
 
-### The REPLY Sub-Menu
-The Reply Sub-Menu facilitates replying to received messages. Depending on the message in question, several options will be available. EasyCPDLC automatically deduces what reply options are valid, so only appropriate options will be displayed. 
+### The REPLY Submenu
+The Reply Submenu facilitates replying to received messages. Depending on the message in question, several options will be available. EasyCPDLC automatically deduces what reply options are valid, so only appropriate options will be displayed. 
 
 | Element | Function |
 | --- | --- |
