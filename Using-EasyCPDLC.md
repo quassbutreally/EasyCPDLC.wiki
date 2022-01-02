@@ -46,10 +46,10 @@ The TELEX Window facilitates sending of TELEX messages and information requests.
 
 | Element | Function |
 |---|---|
-| The Message Manipulation Panel | The Message Manipulation panel facilitates the editing of messages. It will display an editable template dependent on the mode of operation the window is in|
-| FREE TEXT | The default state of the TELEX Window. Puts the Message Manipulation Panel into [FREE TEXT Mode](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#free-text-mode).|
-| METAR |  Puts the Message Manipulation Panel into [METAR REQUEST Mode](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#metar-request-mode).|
-| ATIS | Puts the Message Manipulation Panel into [ATIS REQUEST Mode](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#atis-request-mode). |
+| The Message Manipulation Panel | The Message Manipulation panel facilitates the editing of messages. It will display an editable template dependent on the mode of operation the window is in. |
+| FREE TEXT | The default state of the TELEX Window. Changes the Message Manipulation Panel to [FREE TEXT Mode](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#free-text-mode).|
+| METAR |  Changes the Message Manipulation Panel to [METAR REQUEST Mode](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#metar-request-mode).|
+| ATIS | Changes the Message Manipulation Panel to [ATIS REQUEST Mode](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#atis-request-mode). |
 | CLEAR | Returns the Message Manipulation Panel to default TELEX state and clears all data fields. |
 | SEND | Sends message. |
 
@@ -58,7 +58,7 @@ FREE TEXT Mode is the default mode of the TELEX subpage. It facilitates the send
 
 ![FREE TEXT Mode Image](https://i.imgur.com/1R0Ay9f.png)
 
-| Element | Function |
+| Element | Description |
 | --- | --- |
 | RECIPIENT | The identifier of the intended recipient of the message. |
 | MSG | The message contents (maximum 255 characters permitted). |
@@ -68,7 +68,7 @@ METAR REQUEST Mode permits the sending of a METAR REQUEST. If successful, the sy
 
 ![METAR REQUEST Mode Image](https://i.imgur.com/8kC79on.png)
 
-| Element | Function |
+| Element | Description |
 | --- | --- |
 | STATION | The ICAO identifier of the requested station. |
 
@@ -77,10 +77,69 @@ ATIS REQUEST Mode permits the sending of a ATIS REQUEST. If successful, the syst
 
 ![ATIS REQUEST Mode Image](https://i.imgur.com/gd9ghSL.png)
 
-| Element | Function |
+| Element | Description |
 | --- | --- |
 | STATION | The ICAO identifier of the requested station. |
 
+## The ATC Window
+The ATC Window facilitates the sending of ATC-specific messages, such as LOGON/LOGOFF, PDC and CPDLC requests and position reports. The ATC Window has several unique modes of operation depending on the type of message being sent.
+
+![ATC Window Image](https://i.imgur.com/ilF9tMu.png)
+
+| Element | Function |
+| --- | --- |
+| The Message Manipulation Panel | The Message Manipulation panel facilitates the editing of messages. It will display an editable template dependent on the mode of operation the window is in. |
+| REQ PDC | Changes the Message Manipulation Panel to PDC Mode. |
+| LOGON | Changes the Message Manipulation Panel to Connection Manage Mode. |
+| REQUEST | Opens the REQUEST Submenu for selecting specific REQUEST Mode. |
+| REPORT | Changes the Message Manipulation Panel to REPORT Mode. |
+| CLEAR | Resets the Message Manipulation Panel to the default (empty) state. |
+| SEND | Sends the message. |
+
+Additionally, all Modes of Operation contain a common field.
+| Element | Description |
+| --- | --- |
+| RECIPIENT | The identifier of the intended recipient. This field will be automatically prefilled with the departure aerodrome if in PDC mode, or with the controlling ATSU in all other modes, if one exists. It is only able to be edited in PDC mode or if no CPDLC connection exists.|
+
+### PDC Mode
+PDC Mode facilitates the sending of Pre-Departure Clearance messages. Almost all fields in this mode are pre-filled but can be edited in case they are incorrectly pre-filled. The format of this message is shown below. Elements between curly brackets are editable by the user.
+
+```REQUEST PREDEP CLEARANCE {CALLSIGN} {AIRCRAFT TYPE}
+TO {DESTINATION} AT {ORIGI}
+STAND {STAND NUMBER} ATIS {ATIS LETTER}
+{ADDITIONAL TEXT (Max 255 characters)}
+```
+
+### Connection Manage Mode
+The Connection Manage Mode facilitates the creation or termination of a connection to an ATSU for the purposes of CPDLC communications. If a connection already exists, EasyCPDLC will terminate the connection when the message is sent. If not, the RECIPIENT field will be blank and EasyCPDLC will attempt to establish a CPDLC connection with the specified recipient.
+
+### REPORT Mode
+REPORT Mode facilitates the sending of CPDLC position reports. Some fields can be prefilled or assisted by EasyCPDLC if Simbrief or a simulator connection exist. Most fields can be edited in case they are incorrectly pre-filled. The format of this message is shown below. Elements between curly brackets are editable by the user.
+
+```POSITION REPORT
+OVERHEAD {WAYPOINT 1} AT {TIME OF ARRIVAL OVERHEAD WAYPOINT 1}Z FL{FLIGHT LEVEL}
+NEXT {WAYPOINT 2} AT {ETA AT WAYPOINT 2}Z
+THEN {WAYPOINT 3}
+```
+
+Where WAYPOINT 1 is the most recently passed fix, WAYPOINT 2 is the next fix and WAYPOINT 3 is the fix after waypoint 2.
+
+The exact logic behind prefilling fields is shown below.
+| Condition | Behaviour |
+| --- | --- |
+| Default | If a previous position report has been made, the WAYPOINT 1 and WAYPOINT 2 fixes will be prefilled from the WAYPOINT 2 and WAYPOINT 3 fields of the last report. TIME OVERHEAD WAYPOINT 1 defaults to the current time. LEVEL defaults to the filed level on the VATSIM flight plan. |
+| Valid Simbrief User ID Specified | EasyCPDLC generates a list of fixes that could be used in a position report. When the WAYPOINT 1 field is changed, the text is compared against this list. If a matching fix is found, EasyCPDLC will automatically attempt to fill the WAYPOINT 1, WAYPOINT 2 and WAYPOINT 3 fields.
+| Flight Simulator Connection Exists | FLIGHT LEVEL is prefilled with the current pressure altitude of the aircraft. |
+
+### REQUEST SUB-MENU
+The REQUEST SUB-MENU lists several sub-modes for the Message Manipulation Panel.
+
+| Element | Function |
+| --- | --- |
+| DIRECT | Changes the Message Manipulation Panel to DIRECT mode. |
+| LEVEL | Changes the Message Manipulation Panel to LEVEL mode. |
+| SPEED | Changes the Message Manipulation Panel to SPEED mode. |
+| WHEN CAN WE? | Changes the Message Manipulation Panel to ENQUIRE mode. |
 
 
 
