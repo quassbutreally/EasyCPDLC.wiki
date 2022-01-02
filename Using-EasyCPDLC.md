@@ -46,6 +46,8 @@ The Reply Submenu facilitates replying to received messages. Depending on the me
 | AFFIRM | Sends an AFFIRM message in reply. |
 | NEGATIVE | Sends a NEGATIVE message in reply. |
 
+***
+
 ## The Settings Window
 The settings window allows the setting/changing of options that dictate how EasyCPDLC behaves.
 
@@ -59,6 +61,8 @@ The settings window allows the setting/changing of options that dictate how Easy
 | Simbrief Pilot ID | If a valid pilot ID is entered, EasyCPDLC will load the most recent flight plan from Simbrief and use that to generate a list of reporting points that can be used for position reports etc. |
 | CANCEL | Cancels all changes and reverts to state before the window was opened. |
 | OK | Saves changes and implements them. |
+
+***
 
 ## The TELEX Window
 The TELEX Window facilitates sending of TELEX messages and information requests. By default, the TELEX window is in the "FREE TEXT" mode of operation.
@@ -101,6 +105,8 @@ ATIS REQUEST Mode permits the sending of a ATIS REQUEST. If successful, the syst
 | Element | Description |
 | --- | --- |
 | STATION | The ICAO identifier of the requested station. |
+
+***
 
 ## The ATC Window
 The ATC Window facilitates the sending of ATC-specific messages, such as LOGON/LOGOFF, PDC and CPDLC requests and position reports. The ATC Window has several unique modes of operation depending on the type of message being sent.
@@ -198,5 +204,6 @@ WHEN CAN WE EXPECT {REQUEST}?
 ```
 Because of the nature of enquiries, several options exist for the REQUEST field. The required mode can be selected by ticking the appropriate box and specifics entered as previously explained.
 
+***
 
 
