@@ -131,8 +131,8 @@ The exact logic behind prefilling fields is shown below.
 | Valid Simbrief User ID Specified | EasyCPDLC generates a list of fixes that could be used in a position report. When the WAYPOINT 1 field is changed, the text is compared against this list. If a matching fix is found, EasyCPDLC will automatically attempt to fill the WAYPOINT 1, WAYPOINT 2 and WAYPOINT 3 fields.
 | Flight Simulator Connection Exists | FLIGHT LEVEL is prefilled with the current pressure altitude of the aircraft. |
 
-### REQUEST SUB-MENU
-The REQUEST SUB-MENU lists several sub-modes for the Message Manipulation Panel.
+### REQUEST Submenu
+The REQUEST Submenu lists several sub-modes for the Message Manipulation Panel.
 
 | Element | Function |
 | --- | --- |
@@ -141,6 +141,41 @@ The REQUEST SUB-MENU lists several sub-modes for the Message Manipulation Panel.
 | SPEED | Changes the Message Manipulation Panel to SPEED mode. |
 | WHEN CAN WE? | Changes the Message Manipulation Panel to ENQUIRE mode. |
 
+#### DIRECT Mode
+DIRECT Mode facilitates sending of direct-to requests. The format of this message is shown below. Elements between curly brackets are editable by the user.
+
+```
+REQUEST DIRECT TO {WAYPOINT} {REASON}
+```
+The REASON field can be selected by either ticking the DUE TO WX or DUE TO A/C PERFORMANCE box. In the case that a valid Simbrief User ID was specified, EasyCPDLC generates a list of fixes. When the WAYPOINT field is changed, the text is compared against this list. If a matching fix is found, EasyCPDLC will prefill the WAYPOINT field with that fix.
+
+#### LEVEL Mode
+LEVEL Mode facilitates sending of level change requests. The format of this message is shown below. Elements between curly brackets are editable by the user.
+
+```
+REQUEST FL{FLIGHT LEVEL} {REASON}
+```
+The REASON field can be selected by either ticking the DUE TO WX or DUE TO A/C PERFORMANCE box.
+
+#### SPEED Mode
+SPEED Mode facilitates sending of speed change requests. SPEED Mode has 2 additional sub-modes, MACH or SPEED, dependent on whether the user intends to request a change in Mach number or a change in IAS. This sub-mode can be changed by selecting MACH or SPEED as appropriate. As of writing, MACH is limited to M0.99 due to limitations with the Hoppie network. The format of this message is shown below. Elements between curly brackets are editable by the user. 
+
+```
+REQUEST MACH: M{MACH NUMBER} {REASON}
+```
+OR
+```
+ REQUEST SPEED: {SPEED}KTS {REASON}
+```
+The REASON field can be selected by either ticking the DUE TO WX or DUE TO A/C PERFORMANCE box.
+
+### ENQUIRE Mode.
+The ENQUIRE Mode facilitates the sending of enquiries to the controlling ATSU. The format of this message is shown below. Elements between curly brackets are editable by the user.
+
+```
+WHEN CAN WE EXPECT {REQUEST}?
+```
+Because of the nature of enquiries, several options exist for the REQUEST field. The required mode can be selected by ticking the appropriate box and specifics entered as previously explained.
 
 
 
