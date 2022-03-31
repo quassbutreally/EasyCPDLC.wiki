@@ -49,6 +49,8 @@ The Reply Submenu facilitates replying to received messages. Depending on the me
 | STANDBY | Sends a STANDBY message in reply. |
 | AFFIRM | Sends an AFFIRM message in reply. |
 | NEGATIVE | Sends a NEGATIVE message in reply. |
+| ACCEPT | Unique to PDC messages, accepts a clearance. |
+| REJECT | Unique to PDC messages, rejects a clearance. |
 
 ***
 
