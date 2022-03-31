@@ -23,7 +23,7 @@ The Main Window is the place from which all other CPDLC functions are launched o
 
 | Element | Function |
 |---|---|
-| The Message Interface | Front and centre of the main window is the message interface. This is where all outbound and inbound messages are displayed. Clicking on any message will show the [Message Management Menu](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#the-message-management-menu). |
+| The Message Interface | Front and centre of the main window is the message interface. This is where all outbound and inbound messages are displayed. Clicking on any message will show the [Message Management Menu](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#the-message-management-menu). Right clicking any unused space will generate the option to DELETE ALL MESSAGES.|
 | The CONNECT Button | The CONNECT Button initialises the connection to all necessary external networks, such as Hoppie, Simbrief and your flight simulator. |
 | The TELEX Button | The TELEX Button opens the [TELEX Window](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#the-telex-window). |
 | The ATC Button | The ATC Button opens the [CPDLC Window](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#the-atc-window). |
