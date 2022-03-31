@@ -23,7 +23,7 @@ The Main Window is the place from which all other CPDLC functions are launched o
 
 | Element | Function |
 |---|---|
-| The Message Interface | Front and centre of the main window is the message interface. This is where all outbound and inbound messages are displayed. Right clicking on a message will bring up the [Message Management Menu](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#the-message-management-menu). |
+| The Message Interface | Front and centre of the main window is the message interface. This is where all outbound and inbound messages are displayed. Clicking on any message will show the [Message Management Menu](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#the-message-management-menu). |
 | The CONNECT Button | The CONNECT Button initialises the connection to all necessary external networks, such as Hoppie, Simbrief and your flight simulator. |
 | The TELEX Button | The TELEX Button opens the [TELEX Window](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#the-telex-window). |
 | The ATC Button | The ATC Button opens the [CPDLC Window](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#the-atc-window). |
@@ -31,12 +31,11 @@ The Main Window is the place from which all other CPDLC functions are launched o
 | The Current ATC Unit Field | The Current ATC Unit Field will display the identifier of the Air Traffic Service Unit (ATSU) that EasyCPDLC is currently communicating with. If there is no valid ATSU, the field will display 4 dashed lines. |
 
 ### The Message Management Menu
-The Message Management Menu facilitates message management. Depending on the message in question, several options will be available.
+The Message Management Menu facilitates message management.
 | Element | Function |
 | --- | --- |
 | DELETE | Deletes the current message. This is disabled for CPDLC messages that have not yet been acknowledged or responded to. |
-| DELETE ALL | Deletes all messages, except for CPDLC messages that have not yet been acknowledged or responded to. |
-| REPLY | Hovering over this shows the [REPLY Submenu](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#the-reply-submenu). Dependent on the type of message, several REPLY options will be available. |
+| REPLY OPTIONS| Depending on the context and the message received, several [REPLY OPTIONS](https://github.com/josh-seagrave/EasyCPDLC/wiki/Using-EasyCPDLC#the-reply-submenu) will be shown. |
 
 ### The REPLY Submenu
 The Reply Submenu facilitates replying to received messages. Depending on the message in question, several options will be available. EasyCPDLC automatically deduces what reply options are valid, so only appropriate options will be displayed. 
